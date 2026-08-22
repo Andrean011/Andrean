@@ -39,6 +39,8 @@
 ###
 
 <div data-importer="techs" align="left">
-  <img src="https://raw.githubusercontent.com/Andrean011/Andrean011/main/Telegram_logo.svg" alt="Telegram" width="40"  />
+ <a href="https://t.me/PoriPoir">
+  <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" alt="Telegram"/>
+</a>
 
 ###
