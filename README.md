@@ -34,4 +34,11 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
 </div>
 
+<h2 data-importer="text" align="left">I Social Media</h2>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://raw.githubusercontent.com/Andrean011/Andrean011/main/Telegram_logo.svg" alt="Telegram" width="40"  />
+
 ###
