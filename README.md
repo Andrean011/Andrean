@@ -40,7 +40,14 @@
 
 <div data-importer="techs" align="left">
  <a href="https://t.me/PoriPoir">
-  <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" alt="Telegram"/>
+  <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="40" alt="Telegram"/>
+    <img width="12" />
+   <a href="https://instagram.com/poripoir8">
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="Instagram"/>
+      <img width="12" />
+     <a href="https://wa.me/62895426627208">
+  <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="40" alt="WhatsApp"/>
+      <img width="12" />
 </a>
 
 ###
