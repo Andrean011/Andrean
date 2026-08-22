@@ -48,6 +48,7 @@
      <a href="https://wa.me/62895426627208">
   <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="40" alt="WhatsApp"/>
       <img width="12" />
+</div>
 </a>
 
 ###
