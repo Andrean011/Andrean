@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Habibi Zakly Khairullah
+# 👋 Hi, I'm Andrean Syahputra P
 
 <!-- Panggil/tuliskan nama file banner mu disini. pastikan file banner udh dalam folder Readme  -->
 
