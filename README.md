@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./assets/banner.jpg.png" width="100%" alt="Banner">
+</p>
+
 <h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
 
 ###
